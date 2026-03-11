@@ -1,6 +1,6 @@
 <div align="center">
 
-# nomi
+# NOMI
 
 **Web で社会の「なんか足りない」の解消を目指す開発チーム**
 
